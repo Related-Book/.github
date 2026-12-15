@@ -6,11 +6,11 @@
 
 ## 基础与编程
 
-[free-programming-books](https://github.com/Related-Book/free-programming-books) · [CS-Notes](https://github.com/Related-Book/CS-Notes) · [hello-algo](https://github.com/Related-Book/hello-algo) · [learn-regex](https://github.com/Related-Book/learn-regex) · [cn-doc-style-guide](https://github.com/Related-Book/cn-doc-style-guide) · [OnJava8](https://github.com/Related-Book/OnJava8)
+[free-programming-books](https://github.com/Related-Book/free-programming-books) · [CS-Notes](https://github.com/Related-Book/CS-Notes) · [hello-algo](https://github.com/Related-Book/hello-algo) · [learn-regex](https://github.com/Related-Book/learn-regex) · [cn-doc-style-guide](https://github.com/Related-Book/cn-doc-style-guide) · [OnJava8](https://github.com/Related-Book/OnJava8) · [fucktodo/the-swift-programming-language-in-chinese](https://github.com/fucktodo/the-swift-programming-language-in-chinese)
 
-## 课程资料
+## 课程、运维与面试
 
-[USTC-Course](https://github.com/Related-Book/USTC-Course) · [zju-icicles](https://github.com/Related-Book/zju-icicles)
+[USTC-Course](https://github.com/Related-Book/USTC-Course) · [zju-icicles](https://github.com/Related-Book/zju-icicles) · [DevopsBooklet](https://github.com/Related-Book/DevopsBooklet) · [CollectAIRelated/BAT_interviews](https://github.com/CollectAIRelated/BAT_interviews)
 
 ## 相关方向
 
