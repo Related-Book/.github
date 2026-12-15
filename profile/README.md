@@ -1,0 +1,17 @@
+# Related Book
+
+编程书目、算法、语言学习、写作和公开课程索引。
+
+[查看全部公开仓库](https://github.com/orgs/Related-Book/repositories) · 以下为精选项目，跨组织项目标明来源。
+
+## 基础与编程
+
+[free-programming-books](https://github.com/Related-Book/free-programming-books) · [CS-Notes](https://github.com/Related-Book/CS-Notes) · [hello-algo](https://github.com/Related-Book/hello-algo) · [learn-regex](https://github.com/Related-Book/learn-regex) · [cn-doc-style-guide](https://github.com/Related-Book/cn-doc-style-guide) · [OnJava8](https://github.com/Related-Book/OnJava8)
+
+## 课程资料
+
+[USTC-Course](https://github.com/Related-Book/USTC-Course) · [zju-icicles](https://github.com/Related-Book/zju-icicles)
+
+## 相关方向
+
+[开发工具与学习索引](https://github.com/fucktodo) · [Git 与 GitHub 实践](https://github.com/AboutGitPersonal)
