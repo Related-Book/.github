@@ -1,4 +1,4 @@
-# Related Book
+# 编程书籍与课程
 
 编程书目、算法、语言学习、写作和公开课程索引。
 
@@ -10,8 +10,16 @@
 
 ## 课程、运维与面试
 
-[USTC-Course](https://github.com/Related-Book/USTC-Course) · [zju-icicles](https://github.com/Related-Book/zju-icicles) · [DevopsBooklet](https://github.com/Related-Book/DevopsBooklet) · [CollectAIRelated/BAT_interviews](https://github.com/CollectAIRelated/BAT_interviews)
+[USTC-Course](https://github.com/Related-Book/USTC-Course) · [zju-icicles](https://github.com/Related-Book/zju-icicles) · [DevopsBooklet](https://github.com/Related-Book/DevopsBooklet) · [BAT_interviews](https://github.com/Related-Book/BAT_interviews)
 
 ## 相关方向
 
 [开发工具与学习索引](https://github.com/fucktodo) · [Git 与 GitHub 实践](https://github.com/AboutGitPersonal)
+
+## 相关项目
+
+[fucktodo/leetcode](https://github.com/fucktodo/leetcode) · [fucktodo/the-swift-programming-language-in-chinese](https://github.com/fucktodo/the-swift-programming-language-in-chinese) · [Game-Challenge/Books](https://github.com/Game-Challenge/Books)
+
+## 相关专题
+
+[AI 模型与应用](https://github.com/CollectAIRelated) · [开发工具与学习索引](https://github.com/fucktodo) · [游戏开发实验与跨领域示例](https://github.com/Game-Challenge) · [Unity 总目录与通用组件](https://github.com/AboutUnity)
