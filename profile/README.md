@@ -20,6 +20,10 @@
 
 [fucktodo/leetcode](https://github.com/fucktodo/leetcode) · [fucktodo/the-swift-programming-language-in-chinese](https://github.com/fucktodo/the-swift-programming-language-in-chinese) · [Game-Challenge/Books](https://github.com/Game-Challenge/Books)
 
+## 计算机体系结构
+
+- [archbase](https://github.com/Related-Book/archbase) · 计算机体系结构教材
+
 ## 相关专题
 
 [AI 应用与集成](https://github.com/CollectAIRelated) · [开发工具与学习索引](https://github.com/fucktodo) · [游戏开发实验室](https://github.com/Game-Challenge) · [Unity 总目录与通用组件](https://github.com/AboutUnity)
