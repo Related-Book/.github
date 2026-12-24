@@ -14,7 +14,7 @@
 
 ## 相关方向
 
-[开发工具与学习索引](https://github.com/fucktodo) · [Git 与 GitHub 实践](https://github.com/AboutGitPersonal)
+[开发工具与学习索引](https://github.com/fucktodo) · [Git 与 GitHub 实践](https://github.com/AboutGitTools)
 
 ## 相关项目
 
